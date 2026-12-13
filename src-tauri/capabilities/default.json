@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Rechte des Hauptfensters. Fremde Seiten (mal.lu-Admin, Anbieter-Panels) laufen in eigenen Fenstern ohne diese Rechte.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
